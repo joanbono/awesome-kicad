@@ -52,6 +52,7 @@ Please take a quick gander at the [contribution guidelines](https://github.com/j
 + [PCBA Partner Fabrication Toolkit](https://github.com/pcbapartner/pcba-fabrication-toolkit): Exports a Gerber/drill ZIP, grouped BOM and placement CSV from the saved project, with a pre-flight report on missing fields, a missing board outline and BOM/placement differences. Runs locally, vendor-neutral.
 
 ##### PCB Design
++ [boulder-hardware](https://github.com/gkochievi/boulder-hardware-skills): Claude plugin with 28 skills that takes a hardware idea to a checked KiCad 10 board — interview, spec, schematic and routed PCB from 19 templates with ERC/DRC, JLCPCB Gerbers/BOM/placement, board review, firmware and bring-up tests. MIT.
 + [NCCM](https://github.com/Mage-Control-Systems-Ltd/NCCM): Net Class Clearance Matrix (NCCM) to generate custom rules for clearances between net classes through a matrix GUI.
 + [Svg2Shenzhen](https://github.com/badgeek/svg2shenzhen): (Discontinued) Inkscape extension for exporting drawings into a KiCad PCB.
 + [Gingerbread](https://github.com/wntrblm/Gingerbread): A tool for converting vector artwork to KiCAD PCB files that lives in your browser.
