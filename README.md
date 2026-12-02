@@ -125,6 +125,7 @@ Please take a quick gander at the [contribution guidelines](https://github.com/j
 #### Symbols
 + [Official KiCad Symbols](https://gitlab.com/kicad/libraries/kicad-symbols)
 + [Arduino Kicad Library](https://github.com/Alarm-Siren/arduino-kicad-library): KiCad Symbol & Footprint Library for Arduino Modules
++ [Volume Source Electronics Magnetics Library](https://github.com/volumesource/volumesource-kicad-library): Open-source KiCad 7/8/9 symbol and nominal SMD footprint library for 1,195 power inductors, common-mode chokes, and ferrite beads with embedded PDF datasheet URLs.
 
 #### Footprints
 + [Official KiCad Footprints](https://gitlab.com/kicad/libraries/kicad-footprints)
