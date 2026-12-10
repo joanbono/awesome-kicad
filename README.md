@@ -53,6 +53,7 @@ Please take a quick gander at the [contribution guidelines](https://github.com/j
 + [Kit PCB placement coordinate readback](https://kit.chcbz.net/tools/pcb-placement-coordinate-readback/): Free browser tool to compare two normalized placement TSVs in the same coordinate convention and flag changes in board side, X/Y, or rotation.
 
 ##### PCB Design
++ [boulder-hardware](https://github.com/gkochievi/boulder-hardware-skills): Claude plugin with 28 skills that takes a hardware idea to a checked KiCad 10 board — interview, spec, schematic and routed PCB from 19 templates with ERC/DRC, JLCPCB Gerbers/BOM/placement, board review, firmware and bring-up tests. MIT.
 + [NCCM](https://github.com/Mage-Control-Systems-Ltd/NCCM): Net Class Clearance Matrix (NCCM) to generate custom rules for clearances between net classes through a matrix GUI.
 + [Svg2Shenzhen](https://github.com/badgeek/svg2shenzhen): (Discontinued) Inkscape extension for exporting drawings into a KiCad PCB.
 + [Gingerbread](https://github.com/wntrblm/Gingerbread): A tool for converting vector artwork to KiCAD PCB files that lives in your browser.
