@@ -131,6 +131,7 @@ Please take a quick gander at the [contribution guidelines](https://github.com/j
 + [Official KiCad Symbols](https://gitlab.com/kicad/libraries/kicad-symbols)
 + [Arduino Kicad Library](https://github.com/Alarm-Siren/arduino-kicad-library): KiCad Symbol & Footprint Library for Arduino Modules
 + [Volume Source Electronics Magnetics Library](https://github.com/volumesource/volumesource-kicad-library): Open-source KiCad 7/8/9 symbol and nominal SMD footprint library for 1,195 power inductors, common-mode chokes, and ferrite beads with embedded PDF datasheet URLs.
++ [SiliconLens](https://github.com/3444170875qqcom-blip/silicon-lens): Zero-upload PDF datasheet parser that generates 2.54 mm `.kicad_sym` schematic symbols and audits `.kicad_sch` schematics against datasheet electrical limits.
 
 #### Footprints
 + [Official KiCad Footprints](https://gitlab.com/kicad/libraries/kicad-footprints)
@@ -155,6 +156,7 @@ Please take a quick gander at the [contribution guidelines](https://github.com/j
 
 #### Verilog / VHDL Tools
 - [KiCadVerilog](https://github.com/galacticstudios/KiCadVerilog): Generate Verilog code from a KiCad netlist.
++ [TimingLens](https://github.com/3444170875qqcom-blip/timing-lens): Local Quartus, Vivado, OpenSTA, and nextpnr static timing report analyzer, VCD waveform viewer, and SDC linter.
 
 #### Project Collections
 + [Awesome KiCad Projects](https://github.com/way2pramil/awesome-kicad-projects): Curated list of open source hardware projects whose PCBs are designed in KiCad.
