@@ -127,6 +127,7 @@ Please take a quick gander at the [contribution guidelines](https://github.com/j
 + [kicad-wakatime](https://github.com/hackclub/kicad-wakatime): WakaTime plugin for KiCAD 8.99
 + [autorouter-bench](https://github.com/Koppar-AI/autorouter-bench): Open benchmark of six autorouters, FreeRouting among them, on eight open-hardware KiCad boards, scored by kicad-cli ratsnest and DRC.
 + [open-pcb-routing-benchmark](https://github.com/calligraphysystems/open-pcb-routing-benchmark): Open-source KiCad & Specctra DSN PCB routing benchmark suite scored by `kicad-cli pcb drc --severity-all` (`0` unconnected items, `0` copper DRC violations).
++ [Kelvin](https://github.com/hridaya423/kelvin): Free open-source (GPL-3.0) PCB design suite rewritten in Rust that opens and saves standard KiCad 10 projects, puts all six editors in one wgpu window, adds a built-in native autorouter and 11 format importers, and runs `kicad-cli`-compatible commands faster (independent project, early beta).
 
 
 #### Symbols
