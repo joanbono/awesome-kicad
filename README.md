@@ -39,6 +39,7 @@ Please take a quick gander at the [contribution guidelines](https://github.com/j
 + [JLCKicadTools](https://github.com/matthewlai/JLCKicadTools): Tool for using JLCPCB assembly service with KiCad
 + [KiZip](https://github.com/gregdavill/KiZip): KiCad Plugin to package gerbers ready for ordering
 + [KiCad JLCPCB BOM Plugin](https://github.com/wokwi/kicad-jlcpcb-bom-plugin): Export a JLCPCB Compatible BOM directly from your KiCad schematic
++ [JLC BOM](https://jlcbom.its01.com): Browser tool that checks KiCad BOM and CPL files for JLCPCB and PCBWay before upload: column mapping, rotation and offset rules, LCSC part number and designator checks, clean CSV export. Files never leave the browser.
 + [kicad-gerberzipper](https://github.com/g200kg/kicad-gerberzipper): KiCad Plot and Zip
 + [kicad-bom-seeedstudio](https://github.com/imrehg/kicad-bom-seeedstudio): KiCad BOM plugin to follow Seeed Studio's Fusion PCBA template
 + [gerber_to_order](https://github.com/asukiaaa/gerber_to_order): A KiCad plugin to create zip compressed gerber files to order for Elecrow, FusionPCB, PCBWay or JLCPCB.
