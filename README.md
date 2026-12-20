@@ -69,7 +69,8 @@ Please take a quick gander at the [contribution guidelines](https://github.com/j
 + [KiCad Templates](https://github.com/sethhillbrand/kicad_templates): Provides a number of additional Board and production house templates for KiCad EDA.
 + [FreeRouting](https://github.com/freerouting/freerouting): Advanced PCB auto-router
 + [uConfig](https://github.com/Robotips/uConfig): Datasheet pinout extractor from PDF and library Stylizer for Kicad.
-+ [KiBot](https://github.com/INTI-CMNB/KiBot): KiCad automation utility.
++ [KiAuto](https://github.com/INTI-CMNB/KiAuto): Automation tools for KiCad, including DRC/ERC checks and CI integration.
++  [KiBot](https://github.com/INTI-CMNB/KiBot): KiCad automation utility.
 + [KiCad RF Tools](https://github.com/easyw/RF-tools-KiCAD): Footprints, wizards and round tracks, mask expander, via fencing
 + [Import-LIB-KiCad-Plugin](https://github.com/Steffen-W/Import-LIB-KiCad-Plugin): Import KiCad component libraries imported from Ultralibrarian and SnapEDA zipfiles.
 + [typeCAD](https://github.com/typecad/pcb): Programmatically create hardware designs with TypeScript. Create/reuse/import version-controlled packages between projects. 
