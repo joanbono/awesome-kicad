@@ -156,6 +156,7 @@ Please take a quick gander at the [contribution guidelines](https://github.com/j
 + [KiCad to Shenzhen PCBA pre-flight checklists](https://github.com/poirot1226/shenzhen-ai-hardware-checklists): Open-source KiCad Gerber, BOM, and CPL export pre-flight checklists for small-batch Shenzhen assembly, plus LCSC Basic vs. Extended part-cost and buyer-side NNN vetting checklists. MIT licensed.
 
 #### 3rd-Party Component Integration
+- [ElagER](https://github.com/Beerlesklopfer/ElageR): Self-hosted parts inventory (AGPL-3.0) that serves its stock as a KiCad HTTP library, checks BOMs against stock, keeps project revisions in Git, exports Gerbers and offers an MCP server for LLMs.
 - [Kandle](https://github.com/HarveyBates/kicad-component-handler): CLI to automatically import 3rd-party components (symbols, footprints and 3D-models) into KiCad.
 
 
