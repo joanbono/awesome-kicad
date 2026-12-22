@@ -90,6 +90,7 @@ Please take a quick gander at the [contribution guidelines](https://github.com/j
 
 
 ##### Presentations
++ [Board2Pdf](https://github.com/dennevi/Board2Pdf): KiCad plugin to export PCB layers to a multi-page PDF using custom templates.
 + [InteractiveHtmlBom](https://github.com/openscopeproject/InteractiveHtmlBom): Generate convenient BOM listing with ability to visually correlate and easily search for components and their placements on the pcb
 
 
