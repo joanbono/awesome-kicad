@@ -146,6 +146,7 @@ Please take a quick gander at the [contribution guidelines](https://github.com/j
 
 #### 3D Models
 + [Official KiCad 3D Models](https://gitlab.com/kicad/libraries/kicad-packages3D)
++ [IC Test Socket 3D STEP & DXF Library](https://github.com/uu0913199-dot/ic-test-socket-3d-step-library): 54 parametric IC test and burn-in socket reference 3D STEP (AP214) models with mounting holes, 2D AutoCAD R12 DXF keep-out layers, and dimensioned SVG PCB blueprints (BGA, FCBGA, QFN, DFN, WSON, WLCSP, SOIC, TSSOP, TO-247-4L Kelvin). MIT licensed.
 
 
 #### Tutorials
