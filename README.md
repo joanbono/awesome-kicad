@@ -115,6 +115,7 @@ Please take a quick gander at the [contribution guidelines](https://github.com/j
 + [kicad-irdrop](https://github.com/firedanceio/kicad-irdrop): DC voltage-drop (IR-drop) analysis of a power rail on the real copper: pours, tracks, pads and via barrels, measured from the regulator's sense point. Reports the worst and median drop at the load pins, vias over their IPC-2221 rating and current-density maps per layer. Runs with KiCad's Python.
 + [kisi](https://github.com/riehlies/kisi): Quick signal and power integrity checks for KiCad boards in the browser or CLI: trace impedance, TDR, crosstalk, channels, IR drop, PDN impedance and temperature. Runs locally, no installation.
 + [kicad-preflight](https://github.com/RakTikoo/kicad-preflight): Preflight checker for KiCad PCB projects, running BOM and design rule checks before ordering.
++ [Impedora Board check](https://impedora.com/board-check/): Free browser tool that checks a `.kicad_pcb` for mistakes that pass DRC: reversed LEDs, wrong pinouts, missing USB-C resistors, far decoupling capacitors, off-target impedance. The board stays on your computer. Also an [open-source KiCad plugin](https://github.com/impedora/kicad-plugin).
 
 
 ##### Converters
