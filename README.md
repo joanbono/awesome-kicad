@@ -116,6 +116,7 @@ Please take a quick gander at the [contribution guidelines](https://github.com/j
 + [kisi](https://github.com/riehlies/kisi): Quick signal and power integrity checks for KiCad boards in the browser or CLI: trace impedance, TDR, crosstalk, channels, IR drop, PDN impedance and temperature. Runs locally, no installation.
 + [kicad-preflight](https://github.com/RakTikoo/kicad-preflight): Preflight checker for KiCad PCB projects, running BOM and design rule checks before ordering.
 + [PCB Fit Check](https://github.com/tenthdrills/pcb-fit-check): Browser check that a board fits its enclosure. Drop in the board STEP and the case STEP or STL; it lines them up in 3D and lists every collision with its depth in mm. Files stay in the browser.
++ [Impedora Board check](https://impedora.com/board-check/): Free browser tool that checks a `.kicad_pcb` for mistakes that pass DRC: reversed LEDs, wrong pinouts, missing USB-C resistors, far decoupling capacitors, off-target impedance. The board stays on your computer. Also an [open-source KiCad plugin](https://github.com/impedora/kicad-plugin).
 
 
 ##### Converters
