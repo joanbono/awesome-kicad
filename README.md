@@ -87,6 +87,7 @@ Please take a quick gander at the [contribution guidelines](https://github.com/j
 + [Cherry Blossom](https://github.com/cherryblossomhq/pcb-editor): Open-source (AGPL-3.0) schematic and PCB editor that runs in the browser. Imports KiCad projects, boards and schematics, and exports a KiCad project with its 3D models, plus Gerbers, Altium and STEP. Autorouter, copper pours, DRC and ERC; in the hosted app, Claude, ChatGPT or Cursor can design boards in it over MCP.
 + [KiCad AI Router](https://github.com/kaushikray2/kicad-ai-router): KiCad 10 plugin that plans routing strategy with an LLM and routes/finishes boards with the TraceMaker engine — via patterns, escape routing, copper pours and cleanup. GPL-3.0.
 + [Tracewright](https://github.com/Huckcity/tracewright): Fast open-source (MIT) Rust PCB autorouter for KiCad and drop-in Freerouting Specctra DSN/SES replacement, with a KiCad PCM plugin, CLI, and WebAssembly demo.
++ [PCBKit](https://pcbkit.io): Hosted workshop for coding agents (Claude, ChatGPT, Codex, over MCP) that designs a device as an ordinary KiCad project: schematic, routed board with ERC/DRC, firmware run on a model of the circuit, case and Gerbers/BOM, shown live in the browser.
 
 
 ##### Presentations
