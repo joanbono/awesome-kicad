@@ -53,6 +53,7 @@ Please take a quick gander at the [contribution guidelines](https://github.com/j
 + [PCBA Partner Fabrication Toolkit](https://github.com/pcbapartner/pcba-fabrication-toolkit): Exports a Gerber/drill ZIP, grouped BOM and placement CSV from the saved project, with a pre-flight report on missing fields, a missing board outline and BOM/placement differences. Runs locally, vendor-neutral.
 + [Kit PCB placement coordinate readback](https://kit.chcbz.net/tools/pcb-placement-coordinate-readback/): Free browser tool to compare two normalized placement TSVs in the same coordinate convention and flag changes in board side, X/Y, or rotation.
 + [kicad-reference-designs](https://github.com/simurqlabs/kicad-reference-designs): JLCPCB's two-layer design rules as a KiCad 10 board to import through Board Setup, checked with KiCad's DRC. CERN-OHL-P-2.0.
++ [DNP Diff](https://gist.github.com/efancyllc/7c6cf98b73e12c211f1a4a884257338d): Compare KiCad position CSV exports with and without `--exclude-dnp` against a separate assembly plan to spot unexpected omissions and retained parts. Runs offline.
 
 ##### PCB Design
 + [boulder-hardware](https://github.com/gkochievi/boulder-hardware-skills): Claude plugin with 28 skills that takes a hardware idea to a checked KiCad 10 board — interview, spec, schematic and routed PCB from 19 templates with ERC/DRC, JLCPCB Gerbers/BOM/placement, board review, firmware and bring-up tests. MIT.
