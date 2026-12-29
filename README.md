@@ -120,6 +120,7 @@ Please take a quick gander at the [contribution guidelines](https://github.com/j
 + [PCB Fit Check](https://github.com/tenthdrills/pcb-fit-check): Browser check that a board fits its enclosure. Drop in the board STEP and the case STEP or STL; it lines them up in 3D and lists every collision with its depth in mm. Files stay in the browser.
 + [Impedora Board check](https://impedora.com/board-check/): Free browser tool that checks a `.kicad_pcb` for mistakes that pass DRC: reversed LEDs, wrong pinouts, missing USB-C resistors, far decoupling capacitors, off-target impedance. The board stays on your computer. Also an [open-source KiCad plugin](https://github.com/impedora/kicad-plugin).
 + [etchy](https://github.com/Cimos/etchy): Compares two versions of a KiCad board, schematic or Gerber set and shows what changed on each layer and net. Desktop viewer, command line and GitHub Action
++ [Embeddronics PCB Copper Weight Converter](https://embeddronics.com/tools/copper-weight-converter): Converts copper weight in oz/ft² to nominal thickness in µm, mm or mils for comparison with a KiCad board stackup.
 
 
 ##### Converters
