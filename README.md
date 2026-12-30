@@ -167,6 +167,7 @@ Please take a quick gander at the [contribution guidelines](https://github.com/j
 #### 3rd-Party Component Integration
 - [ElagER](https://github.com/Beerlesklopfer/ElageR): Self-hosted parts inventory (AGPL-3.0) that serves its stock as a KiCad HTTP library, checks BOMs against stock, keeps project revisions in Git, exports Gerbers and offers an MCP server for LLMs.
 - [Kandle](https://github.com/HarveyBates/kicad-component-handler): CLI to automatically import 3rd-party components (symbols, footprints and 3D-models) into KiCad.
+- [PCB Parts MCP](https://pcbparts.dev): Part search for AI assistants, with specs, live stock and prices from JLCPCB, Mouser and DigiKey.
 
 
 #### Verilog / VHDL Tools
