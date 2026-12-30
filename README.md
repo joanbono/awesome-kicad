@@ -121,6 +121,7 @@ Please take a quick gander at the [contribution guidelines](https://github.com/j
 + [Impedora Board check](https://impedora.com/board-check/): Free browser tool that checks a `.kicad_pcb` for mistakes that pass DRC: reversed LEDs, wrong pinouts, missing USB-C resistors, far decoupling capacitors, off-target impedance. The board stays on your computer. Also an [open-source KiCad plugin](https://github.com/impedora/kicad-plugin).
 + [etchy](https://github.com/Cimos/etchy): Compares two versions of a KiCad board, schematic or Gerber set and shows what changed on each layer and net. Desktop viewer, command line and GitHub Action
 + [Embeddronics PCB Copper Weight Converter](https://embeddronics.com/tools/copper-weight-converter): Converts copper weight in oz/ft² to nominal thickness in µm, mm or mils for comparison with a KiCad board stackup.
++ [hardware-engineering-skills](https://github.com/bytarik/hardware-engineering-skills): MIT-licensed Agent Skills and 14 stdlib-only Python tools for KiCad 9/10 streaming `.kicad_pcb` audits (proximity, mounting holes, density/arcs, trace-drop), DRC/Gerber/BOM/CPL parity, JLCPCB rotation fixes, 15 physics/safety calculators, and SHA-256 release manifests.
 + [ShipAtoms PCB Trace Width Calculator](https://shipatoms.com/tools/pcb-trace-width-calculator): Estimates PCB copper trace width for a given current, copper weight and temperature rise using an IPC-2221 curve fit.
 
 
