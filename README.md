@@ -36,6 +36,7 @@ Please take a quick gander at the [contribution guidelines](https://github.com/j
 + [KiABOM](https://github.com/Mage-Control-Systems-Ltd/KiABOM): Simple BOM generation with online supplier data.
 + [KiCost](https://github.com/xesscorp/KiCost): Build cost spreadsheet for a KiCad project.
 + [KiBoM](https://github.com/SchrodingersGat/KiBoM): Configurable BoM generation tool for KiCad EDA
++ [KiCad Variant Rows](https://github.com/sunxiuguo/kicad-variant-rows): Local MIT-licensed CLI to export one BOM row per reference and named assembly variant in KiCad 10, retaining native DNP markers (engineering preview, Linux tested).
 + [JLCKicadTools](https://github.com/matthewlai/JLCKicadTools): Tool for using JLCPCB assembly service with KiCad
 + [KiZip](https://github.com/gregdavill/KiZip): KiCad Plugin to package gerbers ready for ordering
 + [KiCad JLCPCB BOM Plugin](https://github.com/wokwi/kicad-jlcpcb-bom-plugin): Export a JLCPCB Compatible BOM directly from your KiCad schematic
